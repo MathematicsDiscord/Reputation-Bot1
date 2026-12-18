@@ -33,6 +33,7 @@ intents.message_content = True
 bot = commands.Bot(command_prefix="+=", intents=intents)
 """
 i suggest we use app commands this is just for the our testing purposes
+and also dont do hybrids
 """
 statuses = cycle([
     discord.Activity(type=discord.ActivityType.listening, name="To the gossips of lecturers"),
